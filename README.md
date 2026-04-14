@@ -67,6 +67,26 @@
 
 **BoostyBridge** is an open-source plugin for Minecraft servers that provides integration with the Boosty.to platform. The plugin automates the process of giving and taking away in-game rewards for Boosty subscriptions.
 
+### Fabric Port (WIP)
+
+Current branch includes an in-progress server-side Fabric mod migration for:
+- Minecraft `26.1`
+- Fabric Loader `0.18.6`
+
+Implemented in Fabric runtime:
+- Boosty auth/token refresh
+- Subscriber lookup and full sync
+- SQLite/MySQL link storage
+- `/boosty` commands (`link`, `info`, `reload`, admin subcommands)
+- Reward command execution (give/take)
+- Global congratulation broadcasts
+- Optional Discord webhook notifications
+- bStats metrics are temporarily disabled in build (repo access issue in environment)
+
+Still pending for full parity:
+- Placeholder integration for Fabric ecosystem
+- Full dedicated-server validation run with build artifacts in this fork
+
 ### Main Features
 
 * **Smart Reward Protection:** Email verification to confirm account ownership (hidden from others).
